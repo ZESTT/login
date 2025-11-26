@@ -48,7 +48,7 @@ const Signup = () => {
       <div className="login-card">
         
         <h2 className="login-title">إنشاء حساب</h2>
-        <p className="login-subtitle">ابدأ رحلتك في النشر معنا.</p>
+        <p className="login-subtitle">ابدأ رحلتك معنا.</p>
 
         <form onSubmit={handleSignup} className="login-form">
           
